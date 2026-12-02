@@ -58,7 +58,7 @@ challenge/
 ├── pwn              # Vulnerable x86-64 ELF
 ├── libc-2.31.so     # Supplied glibc
 ├── ld-2.31.so       # Matching dynamic loader
-├── exp.py           # Exploit script
+├── exploit.py       # Exploit script
 └── README.md        # This write-up
 ```
 
