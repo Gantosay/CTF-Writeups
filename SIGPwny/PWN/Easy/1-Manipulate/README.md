@@ -9,7 +9,7 @@
 | **Exploitation technique** | Data-oriented exploitation — overwrite an adjacent local variable, not the return address |
 | **Architecture** | x86-64, little-endian |
 | **Goal** | Change a local `uint64_t number` from `0xdeadbeef` to `0xcafebabe` so the program's own `if` branch runs `print_flag()` |
-| **Author:** Gantosay |
+| **Author:**  |  Gantosay |
 
 This is one of the gentlest possible introductions to stack overflows: there is no return-address overwrite, no ROP chain, and no shellcode. The entire exploit is "overflow a buffer just far enough to land on the *next* variable, and give that variable the value the program is already looking for."
 
