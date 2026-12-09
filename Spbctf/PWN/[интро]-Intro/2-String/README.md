@@ -706,7 +706,7 @@ Compile and run (from the directory that contains `mc2`):
 
 ```bash
 gcc -O0 -Wall -Wextra -o ptrace_exploit ptrace_exploit.c
-./solve
+./ptrace_exploit
 ```
 
 Expected output: the program's own text, ending with the flag line, then `[+] child exited with status 0`.
